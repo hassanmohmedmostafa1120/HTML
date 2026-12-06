@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --red: #c8102e;
+  --green: #1f9d57;
+  --gray: #6b7185;
+  --border: #e4e6ee;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #1f2433;
+  min-height: 100vh;
+  background-color: #f7f7fb;
+  background-image:
+    radial-gradient(circle at top left, #ffe3e6, transparent 40%),
+    radial-gradient(circle at bottom right, #e3e8ff, transparent 40%);
+}
+
+main {
+  padding: 40px 16px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  font-size: 34px;
+}
+
+.header h1 span {
+  border-bottom: 4px solid var(--red);
+}
+
+.quiz {
+  max-width: 640px;
+  width: 100%;
+  margin: auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.tab-input {
+  display: none;
+}
+
+.tabs {
+  display: flex;
+  gap: 5px;
+  padding: 5px;
+  margin-bottom: 25px;
+  background-color: #f0f1f6;
+  border-radius: 12px;
+}
+
+.tabs label {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  color: var(--gray);
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.tabs label:hover {
+  color: #1f2433;
+}
+
+.panel {
+  display: none;
+}
+
+.quiz:has(#tab-html:checked) #panel-html,
+.quiz:has(#tab-css:checked) #panel-css,
+.quiz:has(#tab-js:checked) #panel-js {
+  display: block;
+}
+
+.quiz:has(#tab-html:checked) label[for="tab-html"],
+.quiz:has(#tab-css:checked) label[for="tab-css"],
+.quiz:has(#tab-js:checked) label[for="tab-js"] {
+  background-color: var(--red);
+  color: white;
+}
+
+.logo {
+  display: block;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+fieldset {
+  border: none;
+  margin-top: 20px;
+}
+
+legend {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+fieldset label {
+  display: block;
+  position: relative;
+  padding: 13px 45px;
+  margin-bottom: 10px;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+fieldset label:hover {
+  border-color: var(--red);
+}
+
+fieldset input {
+  position: absolute;
+  opacity: 0;
+}
+
+fieldset label::before {
+  content: "";
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  margin-top: -9px;
+  border: 2px solid #b9bdcc;
+  border-radius: 50%;
+}
+
+fieldset label:has(input:checked) {
+  background-color: #fdeeee;
+  border-color: var(--red);
+}
+
+fieldset label:has(input:checked)::before {
+  background-color: var(--red);
+  border-color: var(--red);
+}
+
+fieldset label:has(input:checked)::after {
+  content: "✗";
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--red);
+  font-weight: bold;
+}
+
+fieldset label.correct:has(input:checked) {
+  background-color: #e9f7ef;
+  border-color: var(--green);
+}
+
+fieldset label.correct:has(input:checked)::before {
+  background-color: var(--green);
+  border-color: var(--green);
+}
+
+fieldset label.correct:has(input:checked)::after {
+  content: "✓";
+  color: var(--green);
+}
+
+button {
+  display: block;
+  margin: 25px auto 0;
+  padding: 12px 30px;
+  color: var(--red);
+  background-color: white;
+  border: 2px solid var(--red);
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--red);
+  color: white;
+}

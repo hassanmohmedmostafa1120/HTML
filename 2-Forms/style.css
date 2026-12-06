@@ -1,0 +1,96 @@
+body {
+  margin: 10px;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+form {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: white;
+}
+
+table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+td {
+  padding: 5px 10px;
+  vertical-align: top;
+}
+
+.header {
+  background-color: #a5383f;
+  height: 100px;
+}
+
+.headerimg {
+  margin-right: 15px;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+}
+
+.headerh {
+  margin-left: 15px;
+  color: white;
+}
+
+.form-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 20px;
+  margin-left: 10px;
+}
+
+.form-title {
+  color: #7a1f25;
+  margin-left: 10px;
+  font-size: 15px;
+}
+
+.section-border {
+  border-top: 1px dashed #d9a3a7;
+  padding-top: 15px;
+}
+
+label {
+  margin-left: 10px;
+  font-size: 13px;
+  color: #777;
+}
+
+input {
+  width: 90%;
+  margin-left: 10px;
+  margin-top: 5px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+  height: 28px;
+}
+
+select {
+  width: 90%;
+  margin-left: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  height: 28px;
+}
+
+.footer {
+  background-color: #a5383f;
+  height: 50px;
+}
+
+button {
+  margin-left: 15px;
+  padding: 8px 20px;
+  border: 1px solid #ccc;
+  background-color: white;
+  cursor: pointer;
+}

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <form action="/submit" method="post">
+      <table>
+        <tr class="header">
+          <td colspan="5">
+            <h1 class="headerh">sponsorship</h1>
+          </td>
+          <td style="text-align: right">
+            <img class="headerimg" src="ITI.jpg" alt="ITI" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="6">
+            <img class="form-img" src="home.jpg" alt="home" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="6">
+            <b class="form-title">non-profit organization</b>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="3">
+            <label for="orgname">name:</label><br />
+            <input id="orgname" name="orgname" type="text" />
+          </td>
+
+          <td colspan="3">
+            <label for="orgphone">phone number:</label><br />
+            <input id="orgphone" name="orgphone" type="tel" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="6">
+            <label for="orgaddress">street address:</label><br />
+            <input id="orgaddress" name="orgaddress" type="text" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2">
+            <label for="orgcity">city:</label><br />
+            <input id="orgcity" name="orgcity" type="text" />
+          </td>
+
+          <td colspan="2">
+            <label for="orgstate">state:</label><br />
+            <input id="orgstate" name="orgstate" type="text" />
+          </td>
+
+          <td colspan="2">
+            <label for="orgzip">zip code:</label><br />
+            <input id="orgzip" name="orgzip" type="text" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="6" class="section-border">
+            <img class="form-img" src="account.jpg" alt="contact" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="6">
+            <b class="form-title">sponsor contact information</b>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="3">
+            <label for="firstname">first name:</label><br />
+            <input id="firstname" name="firstname" type="text" />
+          </td>
+
+          <td colspan="3">
+            <label for="lastname">last name:</label><br />
+            <input id="lastname" name="lastname" type="text" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="3">
+            <label for="phone">phone number:</label><br />
+            <input id="phone" name="phone" type="tel" />
+          </td>
+
+          <td colspan="3">
+            <label for="email">email address:</label><br />
+            <input id="email" name="email" type="email" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="6">
+            <label for="address">street address:</label><br />
+            <input id="address" name="address" type="text" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2">
+            <label for="city">city:</label><br />
+            <input id="city" name="city" type="text" />
+          </td>
+
+          <td colspan="2">
+            <label for="state">state:</label><br />
+            <input id="state" name="state" type="text" />
+          </td>
+
+          <td colspan="2">
+            <label for="zip">zip code:</label><br />
+            <input id="zip" name="zip" type="text" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="6" class="section-border">
+            <img class="form-img" src="dollar.jpg" alt="donation" />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="3">
+            <label for="donation">donation amount:</label><br />
+            <select id="donation" name="donation">
+              <option value="">Select amount</option>
+              <option value="25">$25</option>
+              <option value="50">$50</option>
+              <option value="100">$100</option>
+              <option value="250">$250</option>
+              <option value="500">$500</option>
+            </select>
+          </td>
+
+          <td colspan="3">
+            <label for="payment">payment method:</label><br />
+            <select id="payment" name="payment">
+              <option value="">Select payment method</option>
+              <option value="cash">Cash</option>
+              <option value="credit">Credit Card</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr class="footer">
+          <td colspan="6">
+            <button type="submit">Submit</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>

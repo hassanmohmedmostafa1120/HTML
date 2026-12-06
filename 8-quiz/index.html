@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="header">
+        <h1><span>Quiz Time</span></h1>
+      </div>
+
+      <form class="quiz">
+        <input
+          type="radio"
+          name="tab"
+          id="tab-html"
+          class="tab-input"
+          checked
+        />
+        <input type="radio" name="tab" id="tab-css" class="tab-input" />
+        <input type="radio" name="tab" id="tab-js" class="tab-input" />
+
+        <div class="tabs">
+          <label for="tab-html">HTML</label>
+          <label for="tab-css">CSS</label>
+          <label for="tab-js">JS</label>
+        </div>
+
+        <section class="panel" id="panel-html">
+          <img class="logo" src="ITI.jpg" alt="ITI logo" />
+          <h2>HTML Quiz</h2>
+          <fieldset>
+            <legend>1. Which tag makes a link?</legend>
+            <label><input type="radio" name="h1" /> &lt;link&gt;</label>
+            <label class="correct"
+              ><input type="radio" name="h1" /> &lt;a&gt;</label
+            >
+            <label><input type="radio" name="h1" /> &lt;href&gt;</label>
+          </fieldset>
+          <fieldset>
+            <legend>2. Which tag is the biggest heading?</legend>
+            <label class="correct"
+              ><input type="radio" name="h2" /> &lt;h1&gt;</label
+            >
+            <label><input type="radio" name="h2" /> &lt;h6&gt;</label>
+            <label><input type="radio" name="h2" /> &lt;head&gt;</label>
+          </fieldset>
+        </section>
+
+        <section class="panel" id="panel-css">
+          <img class="logo" src="ITI.jpg" alt="ITI logo" />
+          <h2>CSS Quiz</h2>
+          <fieldset>
+            <legend>1. What does CSS stand for?</legend>
+            <label
+              ><input type="radio" name="c1" /> Computer Style Sheets</label
+            >
+            <label class="correct"
+              ><input type="radio" name="c1" /> Cascading Style Sheets</label
+            >
+            <label
+              ><input type="radio" name="c1" /> Creative Style System</label
+            >
+          </fieldset>
+          <fieldset>
+            <legend>2. Which property changes text color?</legend>
+            <label><input type="radio" name="c2" /> font-color</label>
+            <label class="correct"
+              ><input type="radio" name="c2" /> color</label
+            >
+            <label><input type="radio" name="c2" /> text-style</label>
+          </fieldset>
+        </section>
+
+        <section class="panel" id="panel-js">
+          <img class="logo" src="ITI.jpg" alt="ITI logo" />
+          <h2>JS Quiz</h2>
+          <fieldset>
+            <legend>1. Which keyword declares a constant?</legend>
+            <label><input type="radio" name="j1" /> var</label>
+            <label class="correct"
+              ><input type="radio" name="j1" /> const</label
+            >
+            <label><input type="radio" name="j1" /> static</label>
+          </fieldset>
+          <fieldset>
+            <legend>2. How do you write a comment in JS?</legend>
+            <label class="correct"
+              ><input type="radio" name="j2" /> // comment</label
+            >
+            <label
+              ><input type="radio" name="j2" /> &lt;!-- comment --&gt;</label
+            >
+            <label><input type="radio" name="j2" /> # comment</label>
+          </fieldset>
+        </section>
+
+        <button type="reset">Reset</button>
+      </form>
+    </main>
+  </body>
+</html>
